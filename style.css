@@ -1,0 +1,21 @@
+#p1{
+    color: rgba(0, 0, 0, 0.47);
+}
+
+button{
+    border-radius: 20px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(46, 61, 6);}
+
+input{
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    background-color: rgba(255, 255, 255, 0.726);
+}
+#myText2{
+    background-color: rgb(255, 255, 255);
+}
+h1{
+    color: rgb(46, 61, 6);
+}
+
